@@ -1,0 +1,13 @@
+# macOS / Windows noise
+.DS_Store
+Thumbs.db
+
+# editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# temp
+*.tmp
+*.bak
