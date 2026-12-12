@@ -84,3 +84,7 @@ survey-solutions-ai-agent-prompt/
 ## License
 
 Released under the **MIT License**. See `LICENSE`.
+
+## 12 December 2026 revision
+
+Upload guidance follows each feature’s template. Roster examples separate copyable expressions from their destination variables.
